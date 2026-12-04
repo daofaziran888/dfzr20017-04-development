@@ -189,6 +189,7 @@ def aggregate_annual_data(year: str) -> dict[str, Any]:
         "training", "exhibition", "survey", "endangerment", "funding",
         "audit", "documentation", "restoration", "product_dev",
         "festival", "digital_archive", "cooperation", "rights",
+        "schedule_sheet",
     ]
     summary = {}
     total_confirmed = 0
